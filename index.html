@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MeowCare - Klinik Medis Kucing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { primary: '#14b8a6', secondary: '#f97316', accent: '#fef3c7' }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased pb-20">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-sm fixed w-full z-50 top-0">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-extrabold text-primary flex items-center gap-2">
+                🐾 Meow<span class="text-secondary">Care</span>
+            </div>
+            <div class="flex gap-6 font-semibold text-slate-600 items-center">
+                <a href="index.html" class="text-primary transition border-b-2 border-primary pb-1">Klinik</a>
+                <a href="petshop.html" class="hover:text-primary transition">Petshop</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="pt-28 pb-16 px-4">
+        <div class="max-w-6xl mx-auto bg-primary rounded-3xl p-8 md:p-12 flex flex-col md:flex-row items-center gap-8 shadow-lg overflow-hidden relative">
+            <div class="relative z-10 md:w-1/2 text-white">
+                <h1 class="text-4xl md:text-5xl font-extrabold mb-4 leading-tight">Layanan Medis Profesional untuk Anabul</h1>
+                <p class="text-teal-100 mb-8">Pemeriksaan kesehatan rutin, vaksinasi, hingga penanganan medis khusus oleh dokter hewan berpengalaman.</p>
+                <a href="#dokter" class="bg-white text-primary px-6 py-3 rounded-xl font-bold hover:bg-slate-100 transition shadow-md">Lihat Jadwal Dokter</a>
+            </div>
+            <div class="md:w-1/2 relative z-10">
+                <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=600&q=80" alt="Kucing Lucu" class="rounded-2xl shadow-xl border-4 border-white transform rotate-2 hover:rotate-0 transition duration-300">
+            </div>
+        </div>
+    </header>
+
+    <!-- Layanan Klinik -->
+    <section class="max-w-6xl mx-auto px-4 py-10">
+        <h2 class="text-2xl font-extrabold mb-6 text-center text-slate-800">Fasilitas & Layanan Medis</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 text-center hover:-translate-y-2 transition duration-300">
+                <div class="text-5xl mb-4">🩺</div>
+                <h3 class="font-bold text-lg mb-2">Konsultasi Umum</h3>
+                <p class="text-sm text-slate-500">Pemeriksaan kesehatan berkala untuk mendeteksi dini masalah kesehatan pada kitten maupun kucing dewasa.</p>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 text-center hover:-translate-y-2 transition duration-300 border-b-4 border-b-secondary">
+                <div class="text-5xl mb-4">💉</div>
+                <h3 class="font-bold text-lg mb-2">Vaksinasi & Deworming</h3>
+                <p class="text-sm text-slate-500">Jadwal vaksinasi lengkap dan pemberian obat cacing rutin untuk menjaga imunitas anabul.</p>
+            </div>
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 text-center hover:-translate-y-2 transition duration-300">
+                <div class="text-5xl mb-4">✂️</div>
+                <h3 class="font-bold text-lg mb-2">Bedah & Rawat Inap</h3>
+                <p class="text-sm text-slate-500">Fasilitas ruang operasi steril dan kandang rawat inap khusus dengan pantauan intensif 24 jam.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profil Dokter -->
+    <section id="dokter" class="max-w-6xl mx-auto px-4 py-10">
+        <h2 class="text-2xl font-extrabold mb-6 text-center text-slate-800">Tim Dokter Hewan Kami</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <!-- Dokter 1 -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden text-center p-6">
+                <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=300&q=80" alt="drh. Sarah" class="w-32 h-32 rounded-full mx-auto object-cover border-4 border-primary mb-4">
+                <h3 class="font-bold text-lg">drh. Sarah Maharani</h3>
+                <p class="text-primary text-sm font-semibold mb-2">Spesialis Feline Medicine</p>
+                <p class="text-xs text-slate-500 mb-4">Berpengalaman lebih dari 8 tahun dalam penanganan penyakit dalam khusus kucing.</p>
+                <button class="bg-slate-100 text-slate-700 px-4 py-2 rounded-lg text-sm font-bold w-full hover:bg-slate-200">Buat Janji</button>
+            </div>
+            <!-- Dokter 2 -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden text-center p-6">
+                <img src="https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=300&q=80" alt="drh. Andi" class="w-32 h-32 rounded-full mx-auto object-cover border-4 border-primary mb-4">
+                <h3 class="font-bold text-lg">drh. Andi Pratama</h3>
+                <p class="text-primary text-sm font-semibold mb-2">Spesialis Bedah & Ortopedi</p>
+                <p class="text-xs text-slate-500 mb-4">Fokus pada tindakan pembedahan jaringan lunak dan sterilisasi anabul.</p>
+                <button class="bg-slate-100 text-slate-700 px-4 py-2 rounded-lg text-sm font-bold w-full hover:bg-slate-200">Buat Janji</button>
+            </div>
+            <!-- Dokter 3 -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-100 overflow-hidden text-center p-6">
+                <img src="https://images.unsplash.com/photo-1594824436998-0387e35b7501?auto=format&fit=crop&w=300&q=80" alt="drh. Nisa" class="w-32 h-32 rounded-full mx-auto object-cover border-4 border-primary mb-4">
+                <h3 class="font-bold text-lg">drh. Nisa Kamila</h3>
+                <p class="text-primary text-sm font-semibold mb-2">Dokter Hewan Umum</p>
+                <p class="text-xs text-slate-500 mb-4">Melayani konsultasi gizi, tumbuh kembang kitten, dan vaksinasi rutin.</p>
+                <button class="bg-slate-100 text-slate-700 px-4 py-2 rounded-lg text-sm font-bold w-full hover:bg-slate-200">Buat Janji</button>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
